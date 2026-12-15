@@ -1,6 +1,6 @@
 {
   "name": "lightroom-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "MCP server for Adobe Lightroom Classic: search, organize, develop, preview and export photos through a Lightroom plugin.",
   "type": "module",
   "main": "dist/index.js",

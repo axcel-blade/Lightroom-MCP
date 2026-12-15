@@ -5,13 +5,13 @@
 | Component | Version |
 |---|---|
 | Lightroom Classic | 11 or later (tested with 16.0.1) |
-| Windows or macOS | Any version your Lightroom Classic supports. macOS is untested. |
+| Windows or macOS | Any version your Lightroom Classic supports. The plugin is untested on macOS. |
 | Node.js | 20.12 or later |
 | pnpm | 10, through `corepack enable` |
 
 ## One-line installer
 
-Available once the first release is published. Read a script before you run it.
+Read a script before you run it.
 
 Windows (PowerShell):
 

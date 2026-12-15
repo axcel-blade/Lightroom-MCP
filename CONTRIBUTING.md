@@ -44,14 +44,16 @@ If you changed `lightroom-scripts/`, also try it in Lightroom Classic and say wh
 
 ## Releasing (maintainers)
 
-1. Branch `release/X.Y.Z` from `develop` and merge it into `main` with a pull request, with everything for the release under `## Unreleased` in `CHANGELOG.md`.
-2. Run **Actions > Release > Run workflow** on `main` with the version. Tick *dry run* first to preview.
-   It updates the version in `package.json` and the plugin, dates the changelog, runs all checks, commits, tags and creates the GitHub Release.
-3. **CD** then builds `lightroom-mcp-X.Y.Z.zip`, test-installs it, attaches it to the release and refreshes the site.
-4. Merge `main` back into `develop`.
+1. Branch `release/X.Y.Z` from `develop`. Set the version in `package.json` and in the plugin's `Info.lua`, and rename
+   `## Unreleased` in `CHANGELOG.md` to `## X.Y.Z — YYYY-MM-DD`, with a new empty `## Unreleased` above it.
+2. Merge it into `main` with a pull request.
+3. Run **Actions > Release > Run workflow** on `main` with the version. Tick *dry run* first to preview.
+   It runs all checks, tags the commit and creates the GitHub Release.
+4. **CD** then builds `lightroom-mcp-X.Y.Z.zip`, test-installs it, attaches it to the release and refreshes the site.
+5. Merge the release branch into `develop`, then delete it.
 
-One-time setup: Settings > Pages > Source = **GitHub Actions**. Because `main` is protected, add a `RELEASE_TOKEN` secret
-(fine-grained token with *contents* and *actions* write) so the workflow can push the version commit and tag.
+One-time setup: Settings > Pages > Source = **GitHub Actions**. The workflow can also set the version itself if you skip step 1,
+but it must then push to the protected `main`, which needs a `RELEASE_TOKEN` secret (fine-grained token with *contents* and *actions* write).
 
 ## Bugs and ideas
 
