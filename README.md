@@ -19,21 +19,29 @@ It does not work with the cloud-based Lightroom app, which has no plugin support
 AI client ──stdio──> MCP server ──files in ~/.lightroom-mcp──> Lightroom plugin (Lua) ──> Lightroom Classic
 ```
 
-> **Status: 0.1.0, early.** Tested by hand in Lightroom Classic 16.0.1 on Windows with JPEG, DNG, NEF, CR2, CR3, ARW and RAF files,
-> in batches of up to 400 photos. macOS has not been tested. The automated tests use a simulated Lightroom SDK.
+> **What is tested:** tried by hand in Lightroom Classic 16.0.1 on Windows with JPEG, DNG, NEF, CR2, CR3, ARW and RAF files,
+> in batches of up to 400 photos. On macOS the server and installer pass automated tests, but the plugin has not been tried in Lightroom.
 
 ## Install
 
-You need Lightroom Classic 11 or later, Node.js 20.12+ and pnpm. From a clone of this repository:
+You need Lightroom Classic 11 or later, Node.js 20.12+ and pnpm.
+
+Windows (PowerShell):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts\install.ps1
+irm https://axcel-blade.github.io/Lightroom-MCP/install.ps1 | iex
 ```
 
-On macOS, run `./scripts/install.sh`. Either script builds the server, installs the Lightroom plugin and prints the config for your AI client.
+macOS (Terminal):
+
+```bash
+curl -fsSL https://axcel-blade.github.io/Lightroom-MCP/install.sh | bash
+```
+
+The installer adds the Lightroom plugin and registers the server with the AI clients it finds.
 Then restart Lightroom Classic and your AI client, and ask: *"Check the Lightroom status, then show me the selected photo."*
 
-Other ways to install, including the one-line installers: [docs/INSTALLATION.md](docs/INSTALLATION.md).
+To install from source, or to see what the installer changes: [docs/INSTALLATION.md](docs/INSTALLATION.md).
 
 ## Tools
 

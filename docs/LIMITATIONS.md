@@ -16,4 +16,4 @@ These are limits of this project:
 - Background jobs are forgotten when the plugin restarts.
 - The cloud-based Lightroom app is not supported.
 
-Not yet tested: macOS, and Lightroom Classic versions other than 16.0.1.
+Not yet tested: the plugin in Lightroom on macOS, and Lightroom Classic versions other than 16.0.1.

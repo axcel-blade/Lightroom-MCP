@@ -36,4 +36,4 @@ Type check, lint and build pass, and so do all 50 tests. These use a simulated L
 - Early on, one `undo` seemed to revert several steps. Every later try reverted exactly one, and the cause is unknown.
 - The source was reorganized after these tests. Since then only the read-only tools that need no photos have been run again in Lightroom. The plugin code is the same.
 - No export ran long enough to continue in the background. Exports use the same job code as imports.
-- macOS is untested.
+- On macOS, CI covers the server, its tests and the installer. The plugin has not been tried in Lightroom there.
