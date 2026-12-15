@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lightroom": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/Lightroom-MCP/dist/index.js"
+      ]
+    }
+  }
+}
