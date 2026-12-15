@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "lightroom": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:\\path\\to\\Lightroom-MCP\\dist\\index.js"
+      ]
+    }
+  }
+}
