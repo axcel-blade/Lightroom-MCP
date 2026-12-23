@@ -13,5 +13,5 @@ return {
 		{ title = 'Stop MCP bridge', file = 'MenuStop.lua' },
 		{ title = 'MCP bridge status', file = 'MenuStatus.lua' },
 	},
-	VERSION = { major = 1, minor = 0, revision = 0 },
+	VERSION = { major = 1, minor = 1, revision = 0 },
 }
