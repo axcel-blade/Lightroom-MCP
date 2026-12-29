@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The installers can remove Lightroom MCP again: `-Uninstall` on Windows, `--uninstall` on macOS.
+
 ## 1.1.0 — 2026-12-23
 
 ### Added
