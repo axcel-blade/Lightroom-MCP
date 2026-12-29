@@ -55,3 +55,25 @@ The plugin starts with Lightroom. To stop or start it, use **File > Plug-in Extr
 
 Restart your MCP client and ask: *"Check the Lightroom status."* It should name your Lightroom version and catalog.
 If not, run `scripts\diagnostics.ps1` (macOS: `./scripts/diagnostics.sh`) and see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
+## Uninstall
+
+Quit your AI clients first. The installer also removes what it installed.
+
+Windows (PowerShell):
+
+```powershell
+& ([scriptblock]::Create((irm https://axcel-blade.github.io/Lightroom-MCP/install.ps1))) -Uninstall
+```
+
+macOS (Terminal):
+
+```bash
+curl -fsSL https://axcel-blade.github.io/Lightroom-MCP/install.sh | bash -s -- --uninstall
+```
+
+This removes the install folder, its `lightroom` entries in your MCP clients, and its plugin in Lightroom. Client entries that start another copy of the server
+stay, and so do your documents, files in the install folder's `output`, Node.js and pnpm. For a custom folder, add
+`-InstallDir` (macOS: `--dir`).
+
+If you installed from source, remove the `lightroom` entry from your clients and what the server put in Lightroom, then delete the project folder.
